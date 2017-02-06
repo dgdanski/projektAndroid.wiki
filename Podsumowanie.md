@@ -1,3 +1,5 @@
+
+***
 ## Co udało się zrobić z zamierzonych rzeczy
 * połączenie dwóch urządzeń
 * synchroniczne odtwarzanie muzyki 
